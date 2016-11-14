@@ -1,0 +1,3 @@
+#**Welcome to the creating-wealth wiki!...
+
+This site concerns the creastions of weslth from little or no investment of any monetary sense. Using suggested techniques and past experiences of others, we will explore suggestive  alternatives of others who  have been successful in establishings better way of life. Proper use of language  is all one needs to make a suggestion.
